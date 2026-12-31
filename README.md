@@ -1,6 +1,6 @@
 # Trustworthy Medical AI
 
-[![ci](https://github.com/JingyaoLU2002/trustworthy-medical-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/JingyaoLU2002/trustworthy-medical-ai/actions/workflows/ci.yml)
+[![ci](https://github.com/JingyaoLu22/Trustworthy-Medical-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/JingyaoLu22/Trustworthy-Medical-AI/actions/workflows/ci.yml)
 
 An agent that answers questions about spots on the skin. It checks a photo with a classifier, looks
 things up in sourced notes, cites them, and offers a referral to a clinician.
