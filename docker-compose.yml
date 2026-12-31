@@ -1,0 +1,18 @@
+# The app plus Phoenix, which shows every step of every conversation at http://localhost:6006
+services:
+  app:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [{path: .env, required: false}]
+    environment:
+      MEDAI_DATA_DIR: /data
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://phoenix:6006
+    volumes:
+      - data:/data
+      - ./runs:/app/runs:ro # for MEDAI_CHECKPOINT=runs/resnet18/model.pt
+    depends_on: [phoenix]
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    ports: ["6006:6006"]
+volumes:
+  data:

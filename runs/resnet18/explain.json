@@ -1,0 +1,7 @@
+{
+  "n": 200,
+  "fraction_hidden": 0.2,
+  "confidence_drop_highlighted": 0.23058272510766983,
+  "confidence_drop_random": 0.02036507919430733,
+  "highlighted_worse_than_random": 0.81
+}

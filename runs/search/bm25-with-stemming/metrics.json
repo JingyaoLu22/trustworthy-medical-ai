@@ -1,0 +1,8 @@
+{
+  "name": "BM25 with stemming",
+  "kind": "search",
+  "n": 40,
+  "recall_at_1": 0.85,
+  "recall_at_3": 0.925,
+  "mrr_at_5": 0.8883333333333333
+}

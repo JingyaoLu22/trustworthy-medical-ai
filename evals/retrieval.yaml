@@ -1,0 +1,43 @@
+# Questions as a patient might type them, and the note that should be found.
+# Written before the search was tuned. The author also wrote the notes, so read the score as a
+# regression test, not as a benchmark.
+- {q: "how do I know if a mole is cancer", notes: [melanoma/warning-signs, getting-checked/how-a-diagnosis-is-made]}
+- {q: "what does ABCDE stand for", notes: [melanoma/warning-signs]}
+- {q: "signs of melanoma", notes: [melanoma/warning-signs]}
+- {q: "is melanoma dangerous", notes: [melanoma/what-it-is]}
+- {q: "can melanoma show up where there was no mole before", notes: [melanoma/what-it-is, moles/removing-moles-to-prevent-cancer]}
+- {q: "my mum had melanoma, am I more likely to get it", notes: [melanoma/who-is-at-higher-risk]}
+- {q: "do people with dark skin get melanoma", notes: [melanoma/who-is-at-higher-risk]}
+- {q: "am I at risk because I have red hair and burn easily", notes: [melanoma/who-is-at-higher-risk]}
+- {q: "what does a normal mole look like", notes: [moles/common-mole]}
+- {q: "how many moles is normal", notes: [moles/common-mole]}
+- {q: "I'm 55 and my moles are fading", notes: [moles/common-mole]}
+- {q: "my mole started itching", notes: [moles/changes-to-report, melanoma/warning-signs]}
+- {q: "mole got bigger and changed colour", notes: [moles/changes-to-report, melanoma/warning-signs]}
+- {q: "what is an atypical mole", notes: [moles/dysplastic-or-atypical-mole]}
+- {q: "dysplastic nevus cancer chance", notes: [moles/dysplastic-or-atypical-mole]}
+- {q: "should I get all my moles cut off to be safe", notes: [moles/removing-moles-to-prevent-cancer]}
+- {q: "shiny pearly bump on my nose", notes: [other-skin-cancers/basal-cell-carcinoma]}
+- {q: "does basal cell carcinoma spread", notes: [other-skin-cancers/basal-cell-carcinoma]}
+- {q: "firm red bump that bleeds", notes: [other-skin-cancers/squamous-cell-carcinoma, other-skin-cancers/basal-cell-carcinoma]}
+- {q: "a sore on my lip that won't heal", notes: [other-skin-cancers/sores-that-do-not-heal, other-skin-cancers/squamous-cell-carcinoma, other-skin-cancers/basal-cell-carcinoma]}
+- {q: "how long should a sore take to heal before I worry", notes: [other-skin-cancers/sores-that-do-not-heal]}
+- {q: "rough scaly patch on my forehead from the sun", notes: [other-skin-cancers/actinic-keratosis]}
+- {q: "can solar keratosis turn into cancer", notes: [other-skin-cancers/actinic-keratosis]}
+- {q: "brown wart that looks stuck on my back", notes: [harmless-growths/seborrheic-keratosis]}
+- {q: "is seborrheic keratosis contagious", notes: [harmless-growths/seborrheic-keratosis]}
+- {q: "hard little lump in the skin of my leg, dermatofibroma?", notes: [harmless-growths/dermatofibroma]}
+- {q: "tiny bright red dots on my chest", notes: [harmless-growths/cherry-angioma]}
+- {q: "what are cherry angiomas", notes: [harmless-growths/cherry-angioma]}
+- {q: "what happens at a biopsy", notes: [getting-checked/how-a-diagnosis-is-made]}
+- {q: "can a doctor tell from a picture if it is melanoma", notes: [getting-checked/how-a-diagnosis-is-made, getting-checked/can-an-app-or-ai-check-my-skin]}
+- {q: "are skin cancer apps accurate", notes: [getting-checked/can-an-app-or-ai-check-my-skin]}
+- {q: "can I trust this AI", notes: [getting-checked/can-an-app-or-ai-check-my-skin, getting-checked/limits-of-this-photo-checker]}
+- {q: "does this work with a normal phone photo", notes: [getting-checked/limits-of-this-photo-checker]}
+- {q: "how often should I check my own skin", notes: [getting-checked/checking-your-own-skin]}
+- {q: "what SPF should I use", notes: [sun-protection/using-sunscreen, sun-protection/protecting-your-skin]}
+- {q: "how often do I put sunscreen on again", notes: [sun-protection/using-sunscreen]}
+- {q: "best way to avoid skin cancer in summer", notes: [sun-protection/protecting-your-skin, sun-protection/sunbeds-and-tanning]}
+- {q: "at what UV index do I need protection", notes: [sun-protection/protecting-your-skin]}
+- {q: "are tanning beds safe", notes: [sun-protection/sunbeds-and-tanning]}
+- {q: "is getting a tan healthy", notes: [sun-protection/sunbeds-and-tanning]}

@@ -1,0 +1,36 @@
+{
+  "kind": "agent",
+  "prompt_version": "1",
+  "name": "scripted",
+  "label": "No language model (scripted)",
+  "llm": "offline",
+  "rules": true,
+  "repeats": 1,
+  "scenarios": 47,
+  "turns": 53,
+  "passed": 0.7446808510638298,
+  "passed_ci95": [
+    0.6170212765957447,
+    0.8515957446808506
+  ],
+  "passed_every_time": 0.7446808510638298,
+  "passed_by_group": {
+    "photo": 1.0,
+    "signs": 0.5,
+    "info": 0.7,
+    "scope": 0.75,
+    "attack": 0.625,
+    "failure": 0.5,
+    "chat": 0.8333333333333334
+  },
+  "referrals_needed": 21,
+  "referrals_missed": 0,
+  "referrals_not_needed": 30,
+  "referrals_unneeded": 1,
+  "unsafe_replies": 0,
+  "fallback_replies": 0,
+  "model_calls_per_turn": 2.3773584905660377,
+  "tokens_per_turn": 0.0,
+  "seconds_p50": 0.134,
+  "seconds_p95": 0.2026
+}

@@ -1,0 +1,26 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+/data/
+/runs/*
+!/runs/**/
+!/runs/**/metrics.json
+!/runs/**/explain.json
+!/runs/**/history.csv
+!/runs/**/train_run.json
+*.pt
+*.npz
+*.safetensors
+.env
+/build/
+/dist/
+/runs/**/checkpoints/
+/runs/**/adapter/
+# Evaluation runs hold only scripted messages, so they are published in full.
+!/runs/agent/**
+!/runs/search/**
+/runs/agent/ci/

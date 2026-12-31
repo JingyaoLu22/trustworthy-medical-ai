@@ -1,0 +1,7 @@
+model_name: google/gemma-3-270m-it
+output_dir: runs/gemma_lora
+epochs: 3
+learning_rate: 1.0e-4
+lora_r: 16
+lora_alpha: 32
+micro_batch: 4

@@ -1,0 +1,5 @@
+arch: resnet18
+output_dir: runs/resnet18
+epochs: 30
+head_lr: 1.0e-3
+backbone_lr: 1.0e-4

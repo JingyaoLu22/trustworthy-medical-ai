@@ -1,0 +1,146 @@
+{
+  "arch": "resnet18",
+  "n": 2005,
+  "accuracy": 0.8763092269326683,
+  "majority_baseline": 0.6688279301745635,
+  "balanced_accuracy": 0.7998872252137035,
+  "macro_f1": 0.8086038406314827,
+  "per_class": {
+    "actinic keratoses": {
+      "recall": 0.5909090909090909,
+      "precision": 0.9285714285714286,
+      "support": 66
+    },
+    "basal cell carcinoma": {
+      "recall": 0.7475728155339806,
+      "precision": 0.7938144329896907,
+      "support": 103
+    },
+    "benign keratosis": {
+      "recall": 0.8136363636363636,
+      "precision": 0.7458333333333333,
+      "support": 220
+    },
+    "dermatofibroma": {
+      "recall": 0.782608695652174,
+      "precision": 0.782608695652174,
+      "support": 23
+    },
+    "melanoma": {
+      "recall": 0.7713004484304933,
+      "precision": 0.6441947565543071,
+      "support": 223
+    },
+    "melanocytic nevi": {
+      "recall": 0.9276659209545116,
+      "precision": 0.9517980107115531,
+      "support": 1341
+    },
+    "vascular lesions": {
+      "recall": 0.9655172413793104,
+      "precision": 0.9655172413793104,
+      "support": 29
+    }
+  },
+  "accuracy_ci95": [
+    0.8608354114713217,
+    0.8902743142144638
+  ],
+  "balanced_accuracy_ci95": [
+    0.7643873518912156,
+    0.835414157748699
+  ],
+  "calibration": {
+    "temperature": 1.7741992213570568,
+    "ece_before": 0.05511431157440323,
+    "ece_after": 0.017927682399749734
+  },
+  "melanoma_argmax": {
+    "sensitivity": 0.7713004484304933,
+    "specificity": 0.94668911335578,
+    "flagged_fraction": 0.13316708229426433
+  },
+  "melanoma_alert": {
+    "threshold": 0.17346684634685516,
+    "target_sensitivity_on_val": 0.9,
+    "sensitivity": 0.9103139013452914,
+    "specificity": 0.8608305274971941,
+    "flagged_fraction": 0.22493765586034914
+  },
+  "abstention": {
+    "threshold": 0.7524445652961731,
+    "coverage": 0.7825436408977556,
+    "accuracy_when_answering": 0.9579349904397706
+  },
+  "latency_single_image": {
+    "device": "mps",
+    "p50_ms": 4.660333499487024,
+    "p95_ms": 5.22946889832383
+  },
+  "parameters": 11180103,
+  "confusion_matrix": [
+    [
+      39,
+      6,
+      13,
+      1,
+      5,
+      2,
+      0
+    ],
+    [
+      2,
+      77,
+      12,
+      2,
+      5,
+      4,
+      1
+    ],
+    [
+      1,
+      2,
+      179,
+      0,
+      18,
+      20,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      18,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      14,
+      0,
+      172,
+      36,
+      0
+    ],
+    [
+      0,
+      9,
+      21,
+      1,
+      66,
+      1244,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      28
+    ]
+  ]
+}

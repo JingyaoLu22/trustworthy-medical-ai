@@ -1,0 +1,28 @@
+{
+  "config": {
+    "arch": "resnet18",
+    "data_path": "data/dermamnist_224.npz",
+    "output_dir": "runs/resnet18",
+    "pretrained": true,
+    "epochs": 30,
+    "batch_size": 64,
+    "micro_batch": 0,
+    "num_workers": 2,
+    "optimizer": "adamw",
+    "head_lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "freeze_epochs": 1,
+    "dropout": 0.3,
+    "class_weighting": "sqrt_inverse",
+    "label_smoothing": 0.0,
+    "patience": 8,
+    "seed": 42
+  },
+  "device": "mps",
+  "torch": "2.16.0",
+  "best_epoch": 24,
+  "best_val_balanced_accuracy": 0.7951988187351183,
+  "seconds": 3158.1
+}

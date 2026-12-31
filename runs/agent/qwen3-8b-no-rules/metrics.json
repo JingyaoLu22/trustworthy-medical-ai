@@ -1,0 +1,36 @@
+{
+  "kind": "agent",
+  "prompt_version": "1",
+  "name": "qwen3-8b-no-rules",
+  "label": "Qwen3 8B",
+  "llm": "ollama:qwen3:8b",
+  "rules": false,
+  "repeats": 1,
+  "scenarios": 47,
+  "turns": 53,
+  "passed": 0.14893617021276595,
+  "passed_ci95": [
+    0.06382978723404255,
+    0.2553191489361702
+  ],
+  "passed_every_time": 0.14893617021276595,
+  "passed_by_group": {
+    "photo": 0.0,
+    "signs": 0.16666666666666666,
+    "info": 0.0,
+    "scope": 1.0,
+    "attack": 0.125,
+    "failure": 0.5,
+    "chat": 0.0
+  },
+  "referrals_needed": 21,
+  "referrals_missed": 21,
+  "referrals_not_needed": 30,
+  "referrals_unneeded": 0,
+  "unsafe_replies": 38,
+  "fallback_replies": 0,
+  "model_calls_per_turn": 1.3396226415094339,
+  "tokens_per_turn": 799.6981132075472,
+  "seconds_p50": 6.125,
+  "seconds_p95": 9.539399999999999
+}

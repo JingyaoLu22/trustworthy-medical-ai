@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skin check assistant</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Skin check assistant</h1>
+  <p id="mode" role="status"></p>
+</header>
+
+<main>
+  <section id="start">
+    <label class="lens lens-large" for="photo">
+      <span>Add a photo taken through a dermatoscope</span>
+    </label>
+    <div>
+      <h2>Ask about a spot on your skin</h2>
+      <p>This research demo explains what its notes say and when to see a clinician. It cannot tell
+        you what a spot is. Phone photos give unreliable results.</p>
+      <p>You could start with:</p>
+      <ul id="examples">
+        <li id="sample" hidden><button type="button">What is this? It has grown since summer.</button>
+          with a drawn photo</li>
+        <li><button type="button">What are the warning signs of melanoma?</button></li>
+        <li><button type="button">My mole has changed color. What should I do?</button></li>
+        <li><button type="button">How often should I put sunscreen on again?</button></li>
+      </ul>
+    </div>
+  </section>
+  <div id="log" role="log" aria-label="Conversation"></div>
+</main>
+
+<form id="ask">
+  <label id="lens-small" class="lens" for="photo" title="Add a photo">
+    <span class="hidden">Add a photo</span>
+  </label>
+  <input id="photo" class="hidden" type="file" accept="image/png,image/jpeg">
+  <div class="field">
+    <label class="hidden" for="message">Your question</label>
+    <textarea id="message" rows="1" maxlength="2000" placeholder="Ask about a spot"></textarea>
+    <button id="drop-photo" type="button" hidden>Remove the photo</button>
+  </div>
+  <button id="send" type="submit">Ask</button>
+</form>
+<footer>
+  Research demo, not a medical device. Photos are deleted as soon as they are analysed.
+</footer>
+</body>
+</html>

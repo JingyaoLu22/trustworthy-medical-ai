@@ -1,0 +1,146 @@
+{
+  "arch": "vit_b_16",
+  "n": 2005,
+  "accuracy": 0.8788029925187032,
+  "majority_baseline": 0.6688279301745635,
+  "balanced_accuracy": 0.8425178852229519,
+  "macro_f1": 0.8209540537706489,
+  "per_class": {
+    "actinic keratoses": {
+      "recall": 0.7424242424242424,
+      "precision": 0.7538461538461538,
+      "support": 66
+    },
+    "basal cell carcinoma": {
+      "recall": 0.8058252427184466,
+      "precision": 0.83,
+      "support": 103
+    },
+    "benign keratosis": {
+      "recall": 0.7,
+      "precision": 0.8850574712643678,
+      "support": 220
+    },
+    "dermatofibroma": {
+      "recall": 0.9130434782608695,
+      "precision": 0.7,
+      "support": 23
+    },
+    "melanoma": {
+      "recall": 0.8071748878923767,
+      "precision": 0.6206896551724138,
+      "support": 223
+    },
+    "melanocytic nevi": {
+      "recall": 0.9291573452647278,
+      "precision": 0.9475285171102662,
+      "support": 1341
+    },
+    "vascular lesions": {
+      "recall": 1.0,
+      "precision": 0.9354838709677419,
+      "support": 29
+    }
+  },
+  "accuracy_ci95": [
+    0.8643391521197007,
+    0.8927680798004988
+  ],
+  "balanced_accuracy_ci95": [
+    0.8140241239930085,
+    0.8698028242663209
+  ],
+  "calibration": {
+    "temperature": 1.1734235466119471,
+    "ece_before": 0.03027569006506049,
+    "ece_after": 0.014148037079861016
+  },
+  "melanoma_argmax": {
+    "sensitivity": 0.8071748878923767,
+    "specificity": 0.9382716049382716,
+    "flagged_fraction": 0.14463840399002495
+  },
+  "melanoma_alert": {
+    "threshold": 0.1648535132408142,
+    "target_sensitivity_on_val": 0.9,
+    "sensitivity": 0.9327354260089686,
+    "specificity": 0.8636363636363636,
+    "flagged_fraction": 0.22493765586034914
+  },
+  "abstention": {
+    "threshold": 0.7745066285133362,
+    "coverage": 0.7955112219451371,
+    "accuracy_when_answering": 0.9517241379310345
+  },
+  "latency_single_image": {
+    "device": "mps",
+    "p50_ms": 19.847979500809743,
+    "p95_ms": 20.353883700136066
+  },
+  "parameters": 85804039,
+  "confusion_matrix": [
+    [
+      49,
+      2,
+      4,
+      4,
+      6,
+      1,
+      0
+    ],
+    [
+      2,
+      83,
+      2,
+      1,
+      6,
+      9,
+      0
+    ],
+    [
+      10,
+      5,
+      154,
+      1,
+      25,
+      25,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      21,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      6,
+      0,
+      180,
+      34,
+      1
+    ],
+    [
+      2,
+      8,
+      8,
+      3,
+      73,
+      1246,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29
+    ]
+  ]
+}
